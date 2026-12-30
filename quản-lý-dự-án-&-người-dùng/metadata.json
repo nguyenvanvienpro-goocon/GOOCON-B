@@ -1,0 +1,6 @@
+{
+  "name": "Quản Lý Dự Án & Người Dùng",
+  "description": "Ứng dụng quản lý dự án và người dùng kết nối trực tiếp cơ sở dữ liệu Supabase REST API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
